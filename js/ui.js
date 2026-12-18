@@ -1,1 +1,0 @@
-// halkana waxynu dhiganyaa code ka ka shaqynaya  (Navbar, active link, mobile menu, cart badge) intas o dhan

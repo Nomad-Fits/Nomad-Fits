@@ -1,1 +1,0 @@
-// halkanaa waxynu dhiganyaa code ka shaqeeya store-ka iyo local storage-ka.
