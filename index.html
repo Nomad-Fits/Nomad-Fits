@@ -1,19 +1,121 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nomad Fits — Home</title>
     <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <header id="navbar">
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 15l4-8 4 8" />
+            </svg>
+            <span>Nomad Fits</span>
+        </a>
 
+        <nav id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="products.html" aria-label="Search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                </svg>
+            </a>
+            <a href="contact.html" aria-label="Account">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                </svg>
+            </a>
+            <a href="cart.html" aria-label="Cart" class="cart-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 4h2l2.5 11h10L20 7H6" />
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="17" cy="20" r="1.5" />
+                </svg>
+                <span id="cart-count">0</span>
+            </a>
+            <button id="menu-toggle" aria-label="Menu">&#9776;</button>
+        </div>
+    </header>
 
+    <main>
+        <!-- Halimo: homepage content goes here -->
+    </main>
 
+    <footer id="footer">
+        <div class="footer-newsletter">
+            <div>
+                <h3>Join the Nomad Community</h3>
+                <p>Get news, offers and new arrivals in your inbox.</p>
+            </div>
+            <form id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
 
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Nomad Fits</a>
+                <p>Stylish, comfortable and adventure-ready clothing for the modern traveler.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">t</a>
+                    <a href="#" aria-label="Instagram">i</a>
+                </div>
+            </div>
 
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h4>Help &amp; Support</h4>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns &amp; Exchanges</a>
+                <a href="#">Size Guide</a>
+                <a href="#">FAQ</a>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p>Mogadishu, Somalia</p>
+                <p>+252 000 000 000</p>
+                <p>hello@nomadfits.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nomad Fits. All rights reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
     <script src="js/menuToggle.js" defer></script>
     <script src="js/api.js" defer></script>
     <script src="js/home.js" defer></script>
 </body>
+
 </html>
