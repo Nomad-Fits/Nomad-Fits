@@ -7,6 +7,14 @@ const sortSelect = document.getElementById("filter-sort");
 
 let allProducts = [];
 
+function escapeHtml(text) {
+  return String(text)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
 async function loadProducts() {
   try {
     if (typeof getProducts === "function") {
@@ -16,7 +24,18 @@ async function loadProducts() {
       if (!res.ok) throw new Error("Request failed");
       allProducts = await res.json();
     }
-    allProducts = allProducts.slice(0, 12);
+    allProducts = allProducts
+      .filter(
+        (p) =>
+          p.category === "men's clothing" || p.category === "women's clothing",
+      )
+      .slice(0, 12);
+
+    if (allProducts.length === 0) {
+      statusEl.textContent = "No products available right now.";
+      return;
+    }
+
     fillCategories();
     render();
     statusEl.textContent = "";
@@ -30,7 +49,7 @@ function fillCategories() {
   cats.forEach((c) => {
     const opt = document.createElement("option");
     opt.value = c;
-    opt.textContent = c;
+    opt.textContent = c.charAt(0).toUpperCase() + c.slice(1);
     categorySelect.appendChild(opt);
   });
 }
@@ -52,16 +71,22 @@ function render() {
       const count = p.rating ? p.rating.count : 0;
       const stars =
         "★".repeat(Math.round(rate)) + "☆".repeat(5 - Math.round(rate));
-      const badge = i === 0 ? '<span class="badge">New</span>' : "";
+      const badge =
+        i === 0
+          ? '<span class="badge">New</span>'
+          : i === 1
+            ? '<span class="badge sale">Sale</span>'
+            : "";
+      const title = escapeHtml(p.title);
       return `
       <article class="product-card">
         <a class="product-image" href="product-detail.html?id=${p.id}">
           ${badge}
-          <img src="${p.image}" alt="${p.title}" loading="lazy">
+          <img src="${p.image}" alt="${title}" loading="lazy">
         </a>
         <div class="product-info">
-          <h3><a href="product-detail.html?id=${p.id}">${p.title}</a></h3>
-          <p class="product-desc">${p.description}</p>
+          <h3><a href="product-detail.html?id=${p.id}">${title}</a></h3>
+          <p class="product-desc">${escapeHtml(p.description)}</p>
           <div class="rating">${stars}<span>(${count})</span></div>
           <div class="product-bottom">
             <span class="price">$${Number(p.price).toFixed(2)}</span>

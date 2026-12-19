@@ -1,13 +1,8 @@
 /* Nomad Fits - Home Page Styles */
-/* Nomad Fits - Contact Page Styles */
-/* SECTIONS */
+
 /* HERO */
-body {
-  font-family: "Montserrat", Arial, sans-serif;
-  margin: 0;
-}
 .hero {
-  min-height: 70vh;
+  min-height: 65vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -15,29 +10,108 @@ body {
   padding: 4rem 1.5rem;
   color: #fff;
   background:
-    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)),
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)),
     url("../images/hero.jpg") center / cover no-repeat,
     #2b3a2f;
 }
 .hero-content {
   max-width: 720px;
 }
+
+/* HERO heading: water text effect */
 .hero h1 {
-  font-size: clamp(2rem, 6vw, 3.8rem);
+  font-size: clamp(2.2rem, 6.5vw, 4.2rem);
   line-height: 1.15;
   margin-bottom: 1rem;
+  filter: drop-shadow(0 3px 12px rgba(0, 0, 0, 0.5));
 }
+.hero h1 .line {
+  display: block;
+  width: fit-content;
+  margin: 0 auto;
+  font-weight: 800;
+  background: linear-gradient(
+    90deg,
+    #8fd8ff 0%,
+    #ffffff 18%,
+    #3aa0ff 36%,
+    #bfe9ff 54%,
+    #ffffff 70%,
+    #5db8ff 86%,
+    #8fd8ff 100%
+  );
+  background-size: 250% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  opacity: 0;
+  animation:
+    fadeUp 0.8s ease forwards,
+    water 7s linear infinite;
+}
+.hero h1 .line:nth-child(1) {
+  animation-delay: 0.2s, 0s;
+}
+.hero h1 .line:nth-child(2) {
+  animation-delay: 0.6s, 0.8s;
+}
+
 .hero p {
   font-size: clamp(0.95rem, 2vw, 1.1rem);
-  margin-bottom: 2rem;
-  opacity: 0.95;
+  max-width: 560px;
+  margin: 0 auto 2rem;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 1s forwards;
 }
 .hero-buttons {
   display: flex;
   gap: 1rem;
   justify-content: center;
   flex-wrap: wrap;
+  opacity: 0;
+  animation: fadeUp 0.8s ease 1.3s forwards;
 }
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes water {
+  from {
+    background-position: 0% 0;
+  }
+  to {
+    background-position: -250% 0;
+  }
+}
+
+/* Old browsers: plain white heading */
+@supports not (background-clip: text) {
+  .hero h1 .line {
+    color: #fff;
+    -webkit-text-fill-color: #fff;
+    background: none;
+  }
+}
+
+/* People who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  .hero h1 .line,
+  .hero p,
+  .hero-buttons {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* BUTTONS */
 .btn {
   display: inline-block;
   padding: 0.8rem 1.6rem;
@@ -66,7 +140,12 @@ body {
   background: #fff;
   color: #111;
 }
+.btn-dark {
+  background: #111;
+  color: #fff;
+}
 
+/* SECTIONS */
 .section {
   max-width: 1200px;
   margin: 0 auto;
@@ -98,10 +177,6 @@ body {
   text-align: center;
   color: #6b7280;
   margin: 1rem 0;
-}
-.btn-dark {
-  background: #111;
-  color: #fff;
 }
 
 /* FEATURED COLLECTIONS */
@@ -224,6 +299,10 @@ body {
   padding: 0.25rem 0.6rem;
   border-radius: 4px;
 }
+.badge.sale {
+  background: #d64545;
+  color: #fff;
+}
 .product-info {
   padding: 1.1rem;
   display: flex;
@@ -235,6 +314,7 @@ body {
   font-size: 0.95rem;
   display: -webkit-box;
   -webkit-line-clamp: 1;
+  line-clamp: 1;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -247,6 +327,7 @@ body {
   color: #6b7280;
   display: -webkit-box;
   -webkit-line-clamp: 2;
+  line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
@@ -281,11 +362,17 @@ body {
   background: #333;
 }
 
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
+#collections {
+  scroll-margin-top: 80px;
+}
+
 /* RESPONSIVE */
 @media (max-width: 1000px) {
-  .collections-grid {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  .collections-grid,
   .products-grid {
     grid-template-columns: repeat(2, 1fr);
   }
