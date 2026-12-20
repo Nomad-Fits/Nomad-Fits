@@ -20,7 +20,7 @@
 
 /* HERO heading: water text effect */
 .hero h1 {
-  font-size: clamp(2.2rem, 6.5vw, 4.2rem);
+  font-size: clamp(1.8rem, 6.5vw, 4.2rem);
   line-height: 1.15;
   margin-bottom: 1rem;
   filter: drop-shadow(0 3px 12px rgba(0, 0, 0, 0.5));
@@ -101,16 +101,6 @@
   }
 }
 
-/* People who prefer less motion */
-@media (prefers-reduced-motion: reduce) {
-  .hero h1 .line,
-  .hero p,
-  .hero-buttons {
-    animation: none;
-    opacity: 1;
-  }
-}
-
 /* BUTTONS */
 .btn {
   display: inline-block;
@@ -143,6 +133,17 @@
 .btn-dark {
   background: #111;
   color: #fff;
+}
+
+/* KEYBOARD FOCUS */
+.btn:focus-visible,
+.add-btn:focus-visible,
+.collection-card:focus-visible,
+.product-image:focus-visible,
+.product-info h3 a:focus-visible,
+.shop-filters select:focus-visible {
+  outline: 3px solid #3aa0ff;
+  outline-offset: 3px;
 }
 
 /* SECTIONS */
@@ -357,6 +358,7 @@
   font-size: 0.8rem;
   font-weight: 600;
   cursor: pointer;
+  transition: background 0.2s;
 }
 .add-btn:hover {
   background: #333;
@@ -368,6 +370,52 @@ html {
 }
 #collections {
   scroll-margin-top: 80px;
+}
+
+/* SCROLL REVEAL (only when JavaScript is on) */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+.js .reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.js .collection-card.reveal:nth-child(2) {
+  transition-delay: 0.1s;
+}
+.js .collection-card.reveal:nth-child(3) {
+  transition-delay: 0.2s;
+}
+.js .collection-card.reveal:nth-child(4) {
+  transition-delay: 0.3s;
+}
+.js .product-card.reveal:nth-child(3n + 2) {
+  transition-delay: 0.1s;
+}
+.js .product-card.reveal:nth-child(3n + 3) {
+  transition-delay: 0.2s;
+}
+
+/* REDUCED MOTION: switch all animations off */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero h1 .line,
+  .hero p,
+  .hero-buttons {
+    animation: none;
+    opacity: 1;
+  }
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
 }
 
 /* RESPONSIVE */

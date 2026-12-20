@@ -1,4 +1,25 @@
 // Nomad Fits - Home Page JavaScript
+document.documentElement.classList.add("js");
+
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const el = entry.target;
+      el.classList.add("visible");
+      revealObserver.unobserve(el);
+      // After the animation, remove the classes so the hover lift works again
+      setTimeout(() => el.classList.remove("reveal", "visible"), 1400);
+    });
+  },
+  { threshold: 0.15 },
+);
+
+function observeReveals(root = document) {
+  root.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+}
+observeReveals();
+
 const FALLBACK_URL = "https://fakestoreapi.com/products";
 const grid = document.getElementById("products-grid");
 const statusEl = document.getElementById("products-status");
@@ -79,7 +100,7 @@ function render() {
             : "";
       const title = escapeHtml(p.title);
       return `
-      <article class="product-card">
+      <article class="product-card reveal">
         <a class="product-image" href="product-detail.html?id=${p.id}">
           ${badge}
           <img src="${p.image}" alt="${title}" loading="lazy">
@@ -96,6 +117,9 @@ function render() {
       </article>`;
     })
     .join("");
+
+  // Make the new cards reveal (without this they stay invisible)
+  observeReveals(grid);
 }
 
 grid.addEventListener("click", (e) => {

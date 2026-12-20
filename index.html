@@ -4,10 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Nomad Fits: stylish, comfortable and adventure-ready clothing for the modern man.">
     <title>Nomad Fits — Home</title>
-    <link rel="stylesheet" href="css/index.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
 </head>
 
 <body>
@@ -50,6 +55,7 @@
             <button id="menu-toggle" aria-label="Menu">&#9776;</button>
         </div>
     </header>
+
     <main>
         <!-- HERO -->
         <section class="hero">
@@ -68,27 +74,27 @@
 
         <!-- FEATURED COLLECTIONS -->
         <section id="collections" class="section">
-            <h2 class="section-title">Featured Collections</h2>
+            <h2 class="section-title reveal">Featured Collections</h2>
             <div class="collections-grid">
-                <a href="products.html" class="collection-card c1">
+                <a href="products.html" class="collection-card c1 reveal">
                     <div class="collection-text">
                         <h3>Adventure Wear</h3>
                         <p>Built for trails and long journeys.</p>
                     </div>
                 </a>
-                <a href="products.html" class="collection-card c2">
+                <a href="products.html" class="collection-card c2 reveal">
                     <div class="collection-text">
                         <h3>Urban Streetwear</h3>
                         <p>Everyday style for the city.</p>
                     </div>
                 </a>
-                <a href="products.html" class="collection-card c3">
+                <a href="products.html" class="collection-card c3 reveal">
                     <div class="collection-text">
                         <h3>Travel Essentials</h3>
                         <p>Lightweight pieces for the road.</p>
                     </div>
                 </a>
-                <a href="products.html" class="collection-card c4">
+                <a href="products.html" class="collection-card c4 reveal">
                     <div class="collection-text">
                         <h3>Winter Nomad</h3>
                         <p>Stay warm wherever you go.</p>
@@ -100,7 +106,7 @@
         <!-- SHOP COLLECTION -->
         <section class="section section-soft">
             <div class="shop-header">
-                <h2 class="section-title left">Shop Collection</h2>
+                <h2 class="section-title left reveal">Shop Collection</h2>
                 <div class="shop-filters">
                     <select id="filter-category" aria-label="Category">
                         <option value="all">All Categories</option>
@@ -127,7 +133,7 @@
                 <p>Get news, offers and new arrivals in your inbox.</p>
             </div>
             <form id="newsletter-form">
-                <input type="email" placeholder="Enter your email" required>
+                <input type="email" placeholder="Enter your email" aria-label="Email address" required>
                 <button type="submit">Subscribe</button>
             </form>
         </div>
@@ -176,10 +182,10 @@
         </div>
     </footer>
 
-    <script src="js/cart.js"></script>
+    <script src="js/cartItems.js"></script>
+    <script src="js/api.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/api.js" defer></script>
-    <script src="js/home.js" defer></script>
+    <script src="js/home.js"></script>
 </body>
 
 </html>
