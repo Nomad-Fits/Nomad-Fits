@@ -1,17 +1,429 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nomad Fits — About</title>
     <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/layout.css">
+      <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <header id="navbar">
+        <a href="index.html" class="logo">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M8 15l4-8 4 8" />
+            </svg>
+            <span>Nomad Fits</span>
+        </a>
+
+        <nav id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="products.html" aria-label="Search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                </svg>
+            </a>
+            <a href="contact.html" aria-label="Account">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M4 21c0-4 4-7 8-7s8 3 8 7" />
+                </svg>
+            </a>
+            <a href="cart.html" aria-label="Cart" class="cart-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 4h2l2.5 11h10L20 7H6" />
+                    <circle cx="9" cy="20" r="1.5" />
+                    <circle cx="17" cy="20" r="1.5" />
+                </svg>
+                <span id="cart-count">0</span>
+            </a>
+            <button id="menu-toggle" aria-label="Menu">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ABOUT HERO -->
+        <section class="about-hero">
+
+            <div class="about-hero-content">
+
+                <span>OUR STORY • OUR IDENTITY</span>
+
+                <h1>
+                    Wear the Journey.
+                    <br>
+                    Live the Adventure.
+                </h1>
+
+                <p>
+                    Discover the story behind Nomad Fits.
+                    Clothing designed for the modern man
+                    who is always ready to explore.
+                </p>
+
+                <a href="#our-story" class="about-btn">
+                    Discover Our Story →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- OUR STORY -->
+        <section class="about-story" id="our-story">
+
+            <div class="about-container story-layout">
+
+                <div class="story-photo">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85"
+                        alt="Adventure in nature">
+                </div>
+
+                <div class="story-text">
+
+                    <span class="section-label">WHO WE ARE</span>
+
+                    <h2>
+                        Fashion Meets
+                        <span>Adventure.</span>
+                    </h2>
+
+                    <p>
+                        Nomad Fits is more than a clothing brand.
+                        It represents a lifestyle built around
+                        exploration, confidence and individuality.
+                    </p>
+
+                    <p>
+                        We believe that great clothing should
+                        make you feel comfortable, confident
+                        and ready for every journey.
+                    </p>
+
+                    <p>
+                        From urban streets to outdoor adventures,
+                        our collections bring together modern
+                        style and everyday functionality.
+                    </p>
+
+                    <a href="index.html" class="story-link">
+                        Explore Our Products →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MISSION AND VISION -->
+        <section class="about-purpose">
+
+            <div class="about-container">
+
+                <div class="purpose-heading">
+                    <span class="section-label">WHAT DRIVES US</span>
+                    <h2>Our Purpose & Direction</h2>
+                    <p>
+                        Everything we do starts with our passion
+                        for style, quality and exploration.
+                    </p>
+                </div>
+
+                <div class="purpose-grid">
+
+                    <div class="purpose-card">
+
+                        <span class="purpose-icon">✦</span>
+
+                        <h3>Our Mission</h3>
+
+                        <p>
+                          
+To provide modern men with stylish, high-quality, and comfortable clothing that combines everyday fashion with adventure-ready functionality.
+                        </p>
+
+                    </div>
+
+                    <div class="purpose-card">
+
+                        <span class="purpose-icon">◎</span>
+
+                        <h3>Our Vision</h3>
+
+                        <p>
+                           To become a trusted fashion destination, inspiring modern men to express their individuality through quality, style, and confidence wherever life takes them.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- WHY NOMAD FITS -->
+        <section class="about-why">
+
+            <div class="about-container">
+
+                <div class="purpose-heading">
+                    <span class="section-label">THE NOMAD DIFFERENCE</span>
+
+                    <h2>Designed for Every Journey.</h2>
+
+                    <p>
+                        The details that make Nomad Fits different.
+                    </p>
+                </div>
+
+                <div class="why-grid">
+
+                    <div class="why-card">
+                        <span>✧</span>
+                        <h3>Quality First</h3>
+                        <p>Products selected with attention to quality and durability.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <span>◈</span>
+                        <h3>Modern Fashion</h3>
+                        <p>Contemporary styles for everyday confidence.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <span>⌁</span>
+                        <h3>Everyday Comfort</h3>
+                        <p>Clothing designed for comfort throughout your day.</p>
+                    </div>
+
+                    <div class="why-card">
+                        <span>♧</span>
+                        <h3>Adventure Spirit</h3>
+                        <p>Inspired by travel, discovery and exploration.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
 
 
 
+        <section class="team-section">
+            <div class="team-container">
 
+
+                <div class="team-heading">
+
+                    <h2>
+                          The People Behind
+                        <br>
+                        <span>The Nomad Style.</span>
+                    
+                    </h2>
+
+                    <p>
+                       Meet the passionate team behind Nomad Fits. From discovering the latest trends to selecting quality styles, we work together to bring you fashion, comfort, and confidence for every journey.
+                    </p>
+
+                </div>
+
+                <div class="team-grid">
+
+                    <label class="team-card">
+
+                        <input type="radio" name="team-member" checked>
+
+                        <img src="images/mohamedsade.jpeg"
+                            alt="Mohamed Sade">
+
+                        <div class="team-overlay">
+
+                            <span class="team-brand">Nomad Fits.</span>
+
+                            <div class="member-details">
+                                <h3>Mohamed Sade</h3>
+                                <p>Founder & CEO Dooltech</p>
+                            </div>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- MEMBER 2 -->
+
+                    <label class="team-card">
+
+                        <input type="radio" name="team-member">
+
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=90"
+                            alt="Ahmed Hassan">
+
+                        <div class="team-overlay">
+
+                            <div class="member-details">
+                                <h3>Ahmed Hassan</h3>
+                                <p>Creative Director</p>
+                            </div>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- MEMBER 3 -->
+
+                    <label class="team-card">
+
+                        <input type="radio" name="team-member">
+
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=90"
+                            alt="Abdullahi Ali">
+
+                        <div class="team-overlay">
+
+                            <div class="member-details">
+                                <h3>Abdullahi Ali</h3>
+                                <p>Project Manager</p>
+                            </div>
+
+                        </div>
+
+                    </label>
+
+
+                    <!-- MEMBER 4 -->
+
+                    <label class="team-card">
+
+                        <input type="radio" name="team-member">
+
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=800&q=90"
+                            alt="Yusuf Omar">
+
+                        <div class="team-overlay">
+
+                            <div class="member-details">
+                                <h3>Yusuf Omar</h3>
+                                <p>Product Designer</p>
+                            </div>
+
+                        </div>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL BANNER -->
+
+        <section class="about-cta">
+
+            <div class="about-cta-content">
+
+                <span>YOUR JOURNEY STARTS HERE</span>
+
+                <h2>
+                    Make Every Journey
+                    <br>
+                    Count.
+                </h2>
+
+                <p>
+                    Discover your style. Explore the world.
+                    Wear the adventure.
+                </p>
+
+                <a href="index.html" class="about-btn">
+                    Shop Nomad Fits →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer id="footer">
+        <div class="footer-newsletter">
+            <div>
+                <h3>Join the Nomad Community</h3>
+                <p>Get news, offers and new arrivals in your inbox.</p>
+            </div>
+            <form id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Nomad Fits</a>
+                <p>Stylish, comfortable and adventure-ready clothing for the modern traveler.</p>
+                <div class="socials">
+                    <a href="#" aria-label="Facebook">f</a>
+                    <a href="#" aria-label="Twitter">t</a>
+                    <a href="#" aria-label="Instagram">i</a>
+                </div>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <a href="index.html">Home</a>
+                <a href="products.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h4>Help &amp; Support</h4>
+                <a href="#">Shipping Info</a>
+                <a href="#">Returns &amp; Exchanges</a>
+                <a href="#">Size Guide</a>
+                <a href="#">FAQ</a>
+            </div>
+
+            <div>
+                <h4>Contact Us</h4>
+                <p>Mogadishu, Somalia</p>
+                <p>+252 000 000 000</p>
+                <p>hello@nomadfits.com</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nomad Fits. All rights reserved.</p>
+            <div>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
 
     <script src="js/menuToggle.js" defer></script>
 </body>
+
 </html>
