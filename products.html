@@ -1,14 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nomad Fits — Products</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/layout.css">
     <link rel="stylesheet" href="css/products.css">
 </head>
+
 <body>
-    <!-- header ka halimo kaso shaqysy wakn -->
     <header id="navbar">
         <a href="index.html" class="logo">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -53,13 +56,13 @@
         <section class="product-header">
             <h1>Our Collection</h1>
             <div class="controls">
-                <select  id="categories-filter" aria-label="Filter by category">
-                 <option value="all">All Categories</option>
+                <select id="category-filter" aria-label="Filter by category">
+                    <option value="all">All Categories</option>
                 </select>
                 <select id="sort-select" aria-label="Sort Products">
-                    <option value="defualt"> Sort: Featured</option>
+                    <option value="default">Sort: Featured</option>
                     <option value="price-asc">Price: Low to High</option>
-                    <option value="price-desc">High to Low</option>
+                    <option value="price-desc">Price: High to Low</option>
                 </select>
             </div>
         </section>
@@ -67,13 +70,10 @@
         <p id="status-message" class="status-message" role="status"></p>
 
         <div id="products-grid" class="products-grid" aria-live="polite">
-            <!--product.js  ayaan kararkisa hlkn ku shubi dona-->
+            <!-- products.js fills the product cards here -->
         </div>
-        
     </main>
 
-
-    <!-- kana waa footerkii  -->
     <footer id="footer">
         <div class="footer-newsletter">
             <div>
@@ -81,7 +81,7 @@
                 <p>Get news, offers and new arrivals in your inbox.</p>
             </div>
             <form id="newsletter-form">
-                <input type="email" placeholder="Enter your email" required>
+                <input type="email" placeholder="Enter your email" aria-label="Email address" required>
                 <button type="submit">Subscribe</button>
             </form>
         </div>
@@ -107,10 +107,10 @@
 
             <div>
                 <h4>Help &amp; Support</h4>
-                <a href="#">Shipping Info</a>
-                <a href="#">Returns &amp; Exchanges</a>
-                <a href="#">Size Guide</a>
-                <a href="#">FAQ</a>
+                <a href="contact.html">Shipping Info</a>
+                <a href="contact.html">Returns &amp; Exchanges</a>
+                <a href="contact.html">Size Guide</a>
+                <a href="contact.html">FAQ</a>
             </div>
 
             <div>
@@ -130,9 +130,10 @@
         </div>
     </footer>
 
-
-    <script src="js/menuToggle.js" defer></script>
-    <script src="js/api.js" defer></script>
-    <script src="js/products.js" defer></script>
+   <script src="js/cartItems.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
 </body>
+
 </html>
